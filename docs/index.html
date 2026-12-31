@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="color-scheme" content="light dark">
+	<title>Overview | Stationeers TestKit</title>
+	<meta name="description" content="Shared xUnit test harness props and composable standalone Unity / Stationeers / Harmony stubs for Stationeers mods and *kit libraries.">
+	<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
+	<header class="site-header">
+		<div class="header-inner">
+			<a class="site-brand" href="./index.html">Stationeers TestKit</a>
+			<nav class="primary-nav" aria-label="Primary">
+				<ul>
+					<li><a href="./index.html" aria-current="page">Overview</a></li>
+					<li><a href="./stubs.html">Stubs</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+	<main class="page-layout">
+		<aside class="page-toc" aria-label="On this page">
+			<p class="page-toc-title">On this page</p>
+			<ul>
+				<li><a href="#api-modules">API modules</a></li>
+				<li><a href="#msbuild-options">MSBuild options</a></li>
+				<li><a href="#stub-layers">Stub Layers</a></li>
+			</ul>
+		</aside>
+		<div class="page-content">
+			<section class="page-intro">
+				<h1 id="main-content" tabindex="-1">Stationeers TestKit</h1>
+				<p class="lead">Shared xUnit test harness props and composable standalone Unity / Stationeers / Harmony stubs for Stationeers mods and <code>*kit</code> libraries.</p>
+			</section>
+			<section>
+				<h2 id="api-modules">API modules</h2>
+				<div tabindex="0" role="region" aria-labelledby="modules-caption" class="table-wrapper">
+					<table>
+						<caption id="modules-caption">Public types in Stationeers TestKit</caption>
+						<thead><tr><th scope="col">Module</th><th scope="col">Type</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#access-tools"><code>AccessTools</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#active-hand-stub"><code>ActiveHandStub</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#animator"><code>Animator</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#application"><code>Application</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#audio-clip"><code>AudioClip</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#blend-mode"><code>BlendMode</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#bounds"><code>Bounds</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#camera"><code>Camera</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#color"><code>Color</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#color32"><code>Color32</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#color-block"><code>ColorBlock</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#color-swatch"><code>ColorSwatch</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#color-utility"><code>ColorUtility</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#construction-panel-stub"><code>ConstructionPanelStub</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#custom-color-state"><code>CustomColorState</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#dlcmanager"><code>DLCManager</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#dlctype"><code>DLCType</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#dynamic-thing"><code>DynamicThing</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#dynamic-thing-recipe-comparable"><code>DynamicThingRecipeComparable</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#filter-mode"><code>FilterMode</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#game-manager"><code>GameManager</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#game-object"><code>GameObject</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#graphics"><code>Graphics</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#harmony"><code>Harmony</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#harmony-method"><code>HarmonyMethod</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#hide-flags"><code>HideFlags</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#inetwork-message"><code>INetworkMessage</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#image-conversion"><code>ImageConversion</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#index-format"><code>IndexFormat</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#input"><code>Input</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#input-prefabs"><code>InputPrefabs</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#interactable"><code>Interactable</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#interactable-state"><code>InteractableState</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#inventory-manager"><code>InventoryManager</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#item"><code>Item</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#item-recipe-comparable"><code>ItemRecipeComparable</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#key-manager"><code>KeyManager</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#key-map"><code>KeyMap</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#localization"><code>Localization</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#localization-localization-thing-dat"><code>Localization.LocalizationThingDat</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#machine-tier"><code>MachineTier</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#material"><code>Material</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#material-global-illumination-flags"><code>MaterialGlobalIlluminationFlags</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#mathf"><code>Mathf</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#matrix4x4"><code>Matrix4x4</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#mesh"><code>Mesh</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#mesh-filter"><code>MeshFilter</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#mesh-renderer"><code>MeshRenderer</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#mesh-topology"><code>MeshTopology</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#mono-behaviour"><code>MonoBehaviour</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#network-client"><code>NetworkClient</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#network-manager"><code>NetworkManager</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#object"><code>Object</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#on-server"><code>OnServer</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#passive-tooltip"><code>PassiveTooltip</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#physics"><code>Physics</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#picture-frame-save-data"><code>PictureFrameSaveData</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#prefab"><code>Prefab</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#quaternion"><code>Quaternion</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#recipe"><code>Recipe</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#rect"><code>Rect</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#rect-int"><code>RectInt</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#render-texture"><code>RenderTexture</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#render-texture-format"><code>RenderTextureFormat</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#render-texture-read-write"><code>RenderTextureReadWrite</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#renderer"><code>Renderer</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#rocket-binary-reader"><code>RocketBinaryReader</code></a></td>
+								<td data-label="Summary">Standalone <code>RocketBinaryReader</code> test stub supporting both a <code>byte</code> array and an externally supplied <code>Stream</code>.</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#rocket-binary-writer"><code>RocketBinaryWriter</code></a></td>
+								<td data-label="Summary">Standalone <code>RocketBinaryWriter</code> test stub supporting both an internal <code>MemoryStream</code> (<code>ToArray</code>) and an externally supplied <code>Stream</code>.</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#shader"><code>Shader</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#simple-fabricator-base"><code>SimpleFabricatorBase</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#slot"><code>Slot</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#spray-can"><code>SprayCan</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#sprite"><code>Sprite</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#stationpedia"><code>Stationpedia</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#structure"><code>Structure</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#structure-save-data"><code>StructureSaveData</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#text-alignment-options"><code>TextAlignmentOptions</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#texture"><code>Texture</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#texture2d"><code>Texture2D</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#texture-format"><code>TextureFormat</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#texture-wrap-mode"><code>TextureWrapMode</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#thing"><code>Thing</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#thing-delayed-action-instance"><code>Thing.DelayedActionInstance</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#thing-save-data"><code>ThingSaveData</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#transform"><code>Transform</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#vector2"><code>Vector2</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#vector3"><code>Vector3</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#vector4"><code>Vector4</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#wait-for-seconds-realtime"><code>WaitForSecondsRealtime</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#world-directory-stub"><code>WorldDirectoryStub</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#world-manager"><code>WorldManager</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#world-manager-recipe-data"><code>WorldManager.RecipeData</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#world-save-stub"><code>WorldSaveStub</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Module"><a href="./stubs.html">Stubs</a></td>
+								<td data-label="Type"><a href="./stubs.html#xml-save-load"><code>XmlSaveLoad</code></a></td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="msbuild-options">MSBuild options</h2>
+				<div tabindex="0" role="region" aria-labelledby="props-caption" class="table-wrapper">
+					<table>
+						<caption id="props-caption">MSBuild properties for Stationeers TestKit</caption>
+						<thead><tr><th scope="col">Property</th><th scope="col">Default</th><th scope="col">Notes</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Property"><code>TestKitStationeersCore</code></td>
+								<td data-label="Default"><code>true</code></td>
+								<td data-label="Notes">Default property declared in StationeersTestKit.props.</td>
+							</tr>
+							<tr>
+								<td data-label="Property"><code>TestKitStationeersNetworking</code></td>
+								<td data-label="Default"><code>false</code></td>
+								<td data-label="Notes">Default property declared in StationeersTestKit.props.</td>
+							</tr>
+							<tr>
+								<td data-label="Property"><code>TestKitUnityCore</code></td>
+								<td data-label="Default"><code>true</code></td>
+								<td data-label="Notes">Default property declared in StationeersTestKit.props.</td>
+							</tr>
+							<tr>
+								<td data-label="Property"><code>TestKitUnityGraphics</code></td>
+								<td data-label="Default"><code>true</code></td>
+								<td data-label="Notes">Default property declared in StationeersTestKit.props.</td>
+							</tr>
+							<tr>
+								<td data-label="Property"><code>TestKitUnityUi</code></td>
+								<td data-label="Default"><code>false</code></td>
+								<td data-label="Notes">Default property declared in StationeersTestKit.props.</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="stub-layers">Stub Layers</h2>
+				<p>Enable any combination of opt-in MSBuild properties before importing <code>StationeersTestKit.props</code>:</p>
+				<ul>
+					<li><code>TestKitUnityCore</code>: <code>UnityEngine.Object</code> (fake-null destroyed equality), <code>HideFlags</code>, <code>Vector2</code>/<code>3</code>/<code>4</code>, <code>Quaternion</code>, <code>Bounds</code>, <code>Matrix4x4</code>, <code>Rect</code>/<code>RectInt</code>, <code>Color</code>/<code>Color32</code>/<code>ColorUtility</code>, <code>Mathf</code>, <code>Transform</code>, <code>MonoBehaviour</code>, <code>Camera</code>, <code>Input</code>, <code>Physics</code>, <code>Animator</code>, <code>WaitForSecondsRealtime</code>, <code>AudioClip</code>.</li>
+					<li><code>TestKitUnityGraphics</code> (implies <code>UnityCore</code>): <code>GameObject</code>, <code>Renderer</code>, <code>MeshRenderer</code>, <code>Shader</code>, <code>Texture</code>, <code>Texture2D</code>, <code>RenderTexture</code>, <code>Graphics</code>, <code>Material</code>, <code>Sprite</code>, <code>ImageConversion</code>, <code>Mesh</code>, <code>MeshFilter</code>.</li>
+					<li><code>TestKitUnityUi</code> (implies <code>UnityCore</code>): <code>UnityEngine.UI.ColorBlock</code>, <code>TMPro.TextAlignmentOptions</code>.</li>
+					<li><code>TestKitStationeersCore</code> (implies <code>UnityCore</code> + <code>UnityGraphics</code>): <code>WorldManager</code>, <code>GameManager</code>, <code>Localization</code>, <code>Prefab</code>, <code>Thing</code>, <code>Structure</code>, <code>DynamicThing</code>, <code>Item</code>, <code>Slot</code>, <code>Interactable</code>, <code>ThingSaveData</code>, <code>SimpleFabricatorBase</code>, <code>XmlSaveLoad</code>, <code>HarmonyLib</code>.</li>
+					<li><code>TestKitStationeersNetworking</code> (implies <code>StationeersCore</code>): <code>NetworkManager</code>, <code>NetworkClient</code>, <code>RocketBinaryWriter</code>, <code>RocketBinaryReader</code>.</li>
+				</ul>
+			</section>
+		</div>
+	</main>
+	<footer class="site-footer">
+		<div class="footer-inner">
+			<p>Stationeers TestKit &middot; MIT Licence &middot; Generated from source XML comments.</p>
+		</div>
+	</footer>
+	<script src="./search-index.js"></script>
+	<script src="./search.js"></script>
+</body>
+</html>

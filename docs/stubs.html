@@ -1,0 +1,3580 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="color-scheme" content="light dark">
+	<title>Stubs | Stationeers TestKit</title>
+	<meta name="description" content="API reference for Stubs in Stationeers TestKit.">
+	<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
+	<header class="site-header">
+		<div class="header-inner">
+			<a class="site-brand" href="./index.html">Stationeers TestKit</a>
+			<nav class="primary-nav" aria-label="Primary">
+				<ul>
+					<li><a href="./index.html">Overview</a></li>
+					<li><a href="./stubs.html" aria-current="page">Stubs</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+	<main class="page-layout">
+		<aside class="page-toc" aria-label="On this page">
+			<p class="page-toc-title">On this page</p>
+			<ul>
+				<li><a href="#access-tools">AccessTools</a></li>
+				<li><a href="#active-hand-stub">ActiveHandStub</a></li>
+				<li><a href="#animator">Animator</a></li>
+				<li><a href="#application">Application</a></li>
+				<li><a href="#audio-clip">AudioClip</a></li>
+				<li><a href="#blend-mode">BlendMode</a></li>
+				<li><a href="#bounds">Bounds</a></li>
+				<li><a href="#camera">Camera</a></li>
+				<li><a href="#color">Color</a></li>
+				<li><a href="#color32">Color32</a></li>
+				<li><a href="#color-block">ColorBlock</a></li>
+				<li><a href="#color-swatch">ColorSwatch</a></li>
+				<li><a href="#color-utility">ColorUtility</a></li>
+				<li><a href="#construction-panel-stub">ConstructionPanelStub</a></li>
+				<li><a href="#custom-color-state">CustomColorState</a></li>
+				<li><a href="#dlcmanager">DLCManager</a></li>
+				<li><a href="#dlctype">DLCType</a></li>
+				<li><a href="#dynamic-thing">DynamicThing</a></li>
+				<li><a href="#dynamic-thing-recipe-comparable">DynamicThingRecipeComparable</a></li>
+				<li><a href="#filter-mode">FilterMode</a></li>
+				<li><a href="#game-manager">GameManager</a></li>
+				<li><a href="#game-object">GameObject</a></li>
+				<li><a href="#graphics">Graphics</a></li>
+				<li><a href="#harmony">Harmony</a></li>
+				<li><a href="#harmony-method">HarmonyMethod</a></li>
+				<li><a href="#hide-flags">HideFlags</a></li>
+				<li><a href="#inetwork-message">INetworkMessage</a></li>
+				<li><a href="#image-conversion">ImageConversion</a></li>
+				<li><a href="#index-format">IndexFormat</a></li>
+				<li><a href="#input">Input</a></li>
+				<li><a href="#input-prefabs">InputPrefabs</a></li>
+				<li><a href="#interactable">Interactable</a></li>
+				<li><a href="#interactable-state">InteractableState</a></li>
+				<li><a href="#inventory-manager">InventoryManager</a></li>
+				<li><a href="#item">Item</a></li>
+				<li><a href="#item-recipe-comparable">ItemRecipeComparable</a></li>
+				<li><a href="#key-manager">KeyManager</a></li>
+				<li><a href="#key-map">KeyMap</a></li>
+				<li><a href="#localization">Localization</a></li>
+				<li><a href="#localization-localization-thing-dat">Localization.LocalizationThingDat</a></li>
+				<li><a href="#machine-tier">MachineTier</a></li>
+				<li><a href="#material">Material</a></li>
+				<li><a href="#material-global-illumination-flags">MaterialGlobalIlluminationFlags</a></li>
+				<li><a href="#mathf">Mathf</a></li>
+				<li><a href="#matrix4x4">Matrix4x4</a></li>
+				<li><a href="#mesh">Mesh</a></li>
+				<li><a href="#mesh-filter">MeshFilter</a></li>
+				<li><a href="#mesh-renderer">MeshRenderer</a></li>
+				<li><a href="#mesh-topology">MeshTopology</a></li>
+				<li><a href="#mono-behaviour">MonoBehaviour</a></li>
+				<li><a href="#network-client">NetworkClient</a></li>
+				<li><a href="#network-manager">NetworkManager</a></li>
+				<li><a href="#object">Object</a></li>
+				<li><a href="#on-server">OnServer</a></li>
+				<li><a href="#passive-tooltip">PassiveTooltip</a></li>
+				<li><a href="#physics">Physics</a></li>
+				<li><a href="#picture-frame-save-data">PictureFrameSaveData</a></li>
+				<li><a href="#prefab">Prefab</a></li>
+				<li><a href="#quaternion">Quaternion</a></li>
+				<li><a href="#recipe">Recipe</a></li>
+				<li><a href="#rect">Rect</a></li>
+				<li><a href="#rect-int">RectInt</a></li>
+				<li><a href="#render-texture">RenderTexture</a></li>
+				<li><a href="#render-texture-format">RenderTextureFormat</a></li>
+				<li><a href="#render-texture-read-write">RenderTextureReadWrite</a></li>
+				<li><a href="#renderer">Renderer</a></li>
+				<li><a href="#rocket-binary-reader">RocketBinaryReader</a></li>
+				<li><a href="#rocket-binary-writer">RocketBinaryWriter</a></li>
+				<li><a href="#shader">Shader</a></li>
+				<li><a href="#simple-fabricator-base">SimpleFabricatorBase</a></li>
+				<li><a href="#slot">Slot</a></li>
+				<li><a href="#spray-can">SprayCan</a></li>
+				<li><a href="#sprite">Sprite</a></li>
+				<li><a href="#stationpedia">Stationpedia</a></li>
+				<li><a href="#structure">Structure</a></li>
+				<li><a href="#structure-save-data">StructureSaveData</a></li>
+				<li><a href="#text-alignment-options">TextAlignmentOptions</a></li>
+				<li><a href="#texture">Texture</a></li>
+				<li><a href="#texture2d">Texture2D</a></li>
+				<li><a href="#texture-format">TextureFormat</a></li>
+				<li><a href="#texture-wrap-mode">TextureWrapMode</a></li>
+				<li><a href="#thing">Thing</a></li>
+				<li><a href="#thing-delayed-action-instance">Thing.DelayedActionInstance</a></li>
+				<li><a href="#thing-save-data">ThingSaveData</a></li>
+				<li><a href="#transform">Transform</a></li>
+				<li><a href="#vector2">Vector2</a></li>
+				<li><a href="#vector3">Vector3</a></li>
+				<li><a href="#vector4">Vector4</a></li>
+				<li><a href="#wait-for-seconds-realtime">WaitForSecondsRealtime</a></li>
+				<li><a href="#world-directory-stub">WorldDirectoryStub</a></li>
+				<li><a href="#world-manager">WorldManager</a></li>
+				<li><a href="#world-manager-recipe-data">WorldManager.RecipeData</a></li>
+				<li><a href="#world-save-stub">WorldSaveStub</a></li>
+				<li><a href="#xml-save-load">XmlSaveLoad</a></li>
+			</ul>
+		</aside>
+		<div class="page-content">
+			<section class="page-intro">
+				<h1 id="main-content" tabindex="-1">Stubs</h1>
+				<p class="lead">Public API types in Stubs (94 types).</p>
+			</section>
+			<section>
+				<h2 id="access-tools"><code>AccessTools</code></h2>
+				<p class="decl">public static class AccessTools &middot; HarmonyLib &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="access-tools-members" class="table-wrapper">
+					<table>
+						<caption id="access-tools-members">AccessTools Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static MethodInfo Method(Type type, string name)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="active-hand-stub"><code>ActiveHandStub</code></h2>
+				<p class="decl">public sealed class ActiveHandStub &middot; Assets.Scripts.Inventory &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="active-hand-stub-members" class="table-wrapper">
+					<table>
+						<caption id="active-hand-stub-members">ActiveHandStub Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Assets.Scripts.Objects.Slot Slot { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="animator"><code>Animator</code></h2>
+				<p class="decl">public static class Animator &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="animator-members" class="table-wrapper">
+					<table>
+						<caption id="animator-members">Animator Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static int StringToHash(string name)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="application"><code>Application</code></h2>
+				<p class="decl">public static class Application &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="application-members" class="table-wrapper">
+					<table>
+						<caption id="application-members">Application Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static bool isBatchMode { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="audio-clip"><code>AudioClip</code></h2>
+				<p class="decl">public class AudioClip : Object &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="audio-clip-members" class="table-wrapper">
+					<table>
+						<caption id="audio-clip-members">AudioClip Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public int samples { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int channels { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int frequency { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool Stream { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float[] Data { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public string Name</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int LengthSamples</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int Channels</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int Frequency</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float[] Samples</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static AudioClip Create(string name, int lengthSamples, int channels, int frequency, bool stream)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool SetData(float[] data, int offsetSamples)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="blend-mode"><code>BlendMode</code></h2>
+				<p class="decl">public enum BlendMode &middot; UnityEngine.Rendering &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="blend-mode-members" class="table-wrapper">
+					<table>
+						<caption id="blend-mode-members">BlendMode Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>Zero = 0</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>One = 1</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>SrcAlpha = 5</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>OneMinusSrcAlpha = 10</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="bounds"><code>Bounds</code></h2>
+				<p class="decl">public struct Bounds &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="bounds-members" class="table-wrapper">
+					<table>
+						<caption id="bounds-members">Bounds Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 center</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 size</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 min</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 max</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Bounds(Vector3 center, Vector3 size)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void Encapsulate(Vector3 point)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="camera"><code>Camera</code></h2>
+				<p class="decl">public class Camera : MonoBehaviour &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="camera-members" class="table-wrapper">
+					<table>
+						<caption id="camera-members">Camera Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static Camera main { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="color"><code>Color</code></h2>
+				<p class="decl">public struct Color : IEquatable&lt;Color&gt; &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="color-members" class="table-wrapper">
+					<table>
+						<caption id="color-members">Color Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public float r</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float g</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float b</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float a</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Color white</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Color black</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Color clear</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Color red</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Color green</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Color blue</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Color(float r, float g, float b, float a = 1f)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Color operator *(Color c, float scalar)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Color Lerp(Color a, Color b, float t)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static implicit operator Color(Color32 c)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static implicit operator Color32(Color c)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void RGBToHSV(Color rgbColor, out float h, out float s, out float v)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Color HSVToRGB(float h, float s, float v)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool Equals(Color other)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override bool Equals(object obj)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override int GetHashCode()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override string ToString()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="color32"><code>Color32</code></h2>
+				<p class="decl">public struct Color32 : IEquatable&lt;Color32&gt; &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="color32-members" class="table-wrapper">
+					<table>
+						<caption id="color32-members">Color32 Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public byte r</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public byte g</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public byte b</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public byte a</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Color32(byte r, byte g, byte b, byte a)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool Equals(Color32 other)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override bool Equals(object obj)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override int GetHashCode()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static bool operator ==(Color32 left, Color32 right)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static bool operator !=(Color32 left, Color32 right)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override string ToString()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="color-block"><code>ColorBlock</code></h2>
+				<p class="decl">public struct ColorBlock &middot; UnityEngine.UI &middot; src/UnityUiStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="color-block-members" class="table-wrapper">
+					<table>
+						<caption id="color-block-members">ColorBlock Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Color normalColor</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Color highlightedColor</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Color pressedColor</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Color selectedColor</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Color disabledColor</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float colorMultiplier</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float fadeDuration</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="color-swatch"><code>ColorSwatch</code></h2>
+				<p class="decl">public class ColorSwatch &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="color-swatch-members" class="table-wrapper">
+					<table>
+						<caption id="color-swatch-members">ColorSwatch Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public UnityEngine.Color Color</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="color-utility"><code>ColorUtility</code></h2>
+				<p class="decl">public static class ColorUtility &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="color-utility-members" class="table-wrapper">
+					<table>
+						<caption id="color-utility-members">ColorUtility Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static string ToHtmlStringRGB(Color color)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="construction-panel-stub"><code>ConstructionPanelStub</code></h2>
+				<p class="decl">public sealed class ConstructionPanelStub &middot; Assets.Scripts.Inventory &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="construction-panel-stub-members" class="table-wrapper">
+					<table>
+						<caption id="construction-panel-stub-members">ConstructionPanelStub Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public bool IsVisible { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="custom-color-state"><code>CustomColorState</code></h2>
+				<p class="decl">public class CustomColorState &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="custom-color-state-members" class="table-wrapper">
+					<table>
+						<caption id="custom-color-state-members">CustomColorState Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public bool IsSet { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int Index { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="dlcmanager"><code>DLCManager</code></h2>
+				<p class="decl">public static class DLCManager &middot; DLC &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="dlcmanager-members" class="table-wrapper">
+					<table>
+						<caption id="dlcmanager-members">DLCManager Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static DLCType GetOwnedDLC()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="dlctype"><code>DLCType</code></h2>
+				<p class="decl">public enum DLCType &middot; DLC &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="dlctype-members" class="table-wrapper">
+					<table>
+						<caption id="dlctype-members">DLCType Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>None = 0</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>MetallicPaints = 1</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="dynamic-thing"><code>DynamicThing</code></h2>
+				<p class="decl">public class DynamicThing : Thing &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="dynamic-thing-members" class="table-wrapper">
+					<table>
+						<caption id="dynamic-thing-members">DynamicThing Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public string Tag { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Reagents.MachineTier RecipeTier { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="dynamic-thing-recipe-comparable"><code>DynamicThingRecipeComparable</code></h2>
+				<p class="decl">public class DynamicThingRecipeComparable &middot; Assets.Scripts.Util &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="dynamic-thing-recipe-comparable-members" class="table-wrapper">
+					<table>
+						<caption id="dynamic-thing-recipe-comparable-members">DynamicThingRecipeComparable Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Dictionary&lt;Objects.DynamicThing, Objects.Recipe&gt; AllRecipes { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool AddRecipeReturnValue { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;WorldManager.RecipeData&gt; AddedRecipes { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int GenerateRecipeListCalls { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool AddRecipe(WorldManager.RecipeData data, object extra)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void GenerateRecipieList()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="filter-mode"><code>FilterMode</code></h2>
+				<p class="decl">public enum FilterMode &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="filter-mode-members" class="table-wrapper">
+					<table>
+						<caption id="filter-mode-members">FilterMode Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>Point</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>Bilinear</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>Trilinear</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="game-manager"><code>GameManager</code></h2>
+				<p class="decl">public class GameManager &middot; Assets.Scripts &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="game-manager-members" class="table-wrapper">
+					<table>
+						<caption id="game-manager-members">GameManager Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static GameManager Instance</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static bool IsBatchMode { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static bool RunSimulation { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static int ColorCount</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static bool IsValidColor(int index)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static ColorSwatch GetColorSwatch(int index)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="game-object"><code>GameObject</code></h2>
+				<p class="decl">public class GameObject : Object &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="game-object-members" class="table-wrapper">
+					<table>
+						<caption id="game-object-members">GameObject Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Transform transform { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int layer { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool activeSelf { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;MeshRenderer&gt; MeshRenderers { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public MeshFilter MeshFilter { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public GameObject()</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public GameObject(string name)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void SetActive(bool value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public T AddComponent&lt;T&gt;() where T : Object, new()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public T GetComponentInChildren&lt;T&gt;(bool includeInactive = false) where T : class</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public T[] GetComponentsInChildren&lt;T&gt;(bool includeInactive = false) where T : class</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="graphics"><code>Graphics</code></h2>
+				<p class="decl">public static class Graphics &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="graphics-members" class="table-wrapper">
+					<table>
+						<caption id="graphics-members">Graphics Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static void Blit(Texture source, RenderTexture dest)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="harmony"><code>Harmony</code></h2>
+				<p class="decl">public sealed class Harmony &middot; HarmonyLib &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="harmony-members" class="table-wrapper">
+					<table>
+						<caption id="harmony-members">Harmony Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;(MethodBase Target, MethodInfo Prefix, MethodInfo Postfix, MethodInfo Transpiler, MethodInfo Finalizer)&gt; Patches { get; }</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;(MethodBase Target, MethodInfo Patch)&gt; Unpatches { get; }</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Exception ThrowOnPatch { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void Patch( MethodBase original, HarmonyMethod prefix = null, HarmonyMethod postfix = null, HarmonyMethod transpiler = null, HarmonyMethod finalizer = null, HarmonyMethod ilmanipulator = null )</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void Unpatch(MethodBase original, MethodInfo patch)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="harmony-method"><code>HarmonyMethod</code></h2>
+				<p class="decl">public sealed class HarmonyMethod &middot; HarmonyLib &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="harmony-method-members" class="table-wrapper">
+					<table>
+						<caption id="harmony-method-members">HarmonyMethod Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public MethodInfo method { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public HarmonyMethod(MethodInfo method)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public HarmonyMethod(Type type, string methodName)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="hide-flags"><code>HideFlags</code></h2>
+				<p class="decl">public enum HideFlags &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="hide-flags-members" class="table-wrapper">
+					<table>
+						<caption id="hide-flags-members">HideFlags Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>None = 0</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>HideInHierarchy = 1</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>HideInInspector = 2</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>DontSaveInEditor = 4</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>NotEditable = 8</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>DontSaveInBuild = 16</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>DontUnloadUnusedAsset = 32</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>DontSave = 52</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>HideAndDontSave = 61</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="inetwork-message"><code>INetworkMessage</code></h2>
+				<p class="decl">public interface INetworkMessage &middot; LaunchPadBooster.Networking &middot; src/StationeersNetworkingStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="inetwork-message-members" class="table-wrapper">
+					<table>
+						<caption id="inetwork-message-members">INetworkMessage Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>void Serialize(Assets.Scripts.Networking.RocketBinaryWriter writer)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>void Deserialize(Assets.Scripts.Networking.RocketBinaryReader reader)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>void Process(long clientId)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="image-conversion"><code>ImageConversion</code></h2>
+				<p class="decl">public static class ImageConversion &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="image-conversion-members" class="table-wrapper">
+					<table>
+						<caption id="image-conversion-members">ImageConversion Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static Func&lt;Texture2D, byte[], bool, bool&gt; LoadImageOverride { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static bool LoadImage(Texture2D tex, byte[] data, bool markNonReadable = false)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static byte[] EncodeToPNG(Texture2D tex)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static byte[] EncodeToJPG(Texture2D tex, int quality)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="index-format"><code>IndexFormat</code></h2>
+				<p class="decl">public enum IndexFormat &middot; UnityEngine.Rendering &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="index-format-members" class="table-wrapper">
+					<table>
+						<caption id="index-format-members">IndexFormat Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>UInt16 = 0</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>UInt32 = 1</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="input"><code>Input</code></h2>
+				<p class="decl">public static class Input &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="input-members" class="table-wrapper">
+					<table>
+						<caption id="input-members">Input Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static Vector2 mouseScrollDelta { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="input-prefabs"><code>InputPrefabs</code></h2>
+				<p class="decl">public static class InputPrefabs &middot; Assets.Scripts.UI &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="input-prefabs-members" class="table-wrapper">
+					<table>
+						<caption id="input-prefabs-members">InputPrefabs Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static void PopulateList()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="interactable"><code>Interactable</code></h2>
+				<p class="decl">public sealed class Interactable &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="interactable-members" class="table-wrapper">
+					<table>
+						<caption id="interactable-members">Interactable Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public int State { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="interactable-state"><code>InteractableState</code></h2>
+				<p class="decl">public sealed class InteractableState &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="interactable-state-members" class="table-wrapper">
+					<table>
+						<caption id="interactable-state-members">InteractableState Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public string StateName { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int State { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="inventory-manager"><code>InventoryManager</code></h2>
+				<p class="decl">public sealed class InventoryManager &middot; Assets.Scripts.Inventory &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="inventory-manager-members" class="table-wrapper">
+					<table>
+						<caption id="inventory-manager-members">InventoryManager Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public ActiveHandStub ActiveHand { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public ConstructionPanelStub ConstructionPanel { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="item"><code>Item</code></h2>
+				<p class="decl">public class Item : DynamicThing &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="item-members" class="table-wrapper">
+					<table>
+						<caption id="item-members">Item Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public float Weight { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="item-recipe-comparable"><code>ItemRecipeComparable</code></h2>
+				<p class="decl">public class ItemRecipeComparable &middot; Assets.Scripts.Util &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="item-recipe-comparable-members" class="table-wrapper">
+					<table>
+						<caption id="item-recipe-comparable-members">ItemRecipeComparable Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Dictionary&lt;Objects.Recipe, Objects.Item&gt; AllRecipes { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool AddRecipeReturnValue { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;WorldManager.RecipeData&gt; AddedRecipes { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool AddRecipe(WorldManager.RecipeData data, object extra)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="key-manager"><code>KeyManager</code></h2>
+				<p class="decl">public static class KeyManager &middot; Assets.Scripts &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="key-manager-members" class="table-wrapper">
+					<table>
+						<caption id="key-manager-members">KeyManager Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static bool GetButton(KeyMap key)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="key-map"><code>KeyMap</code></h2>
+				<p class="decl">public enum KeyMap &middot; Assets.Scripts &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="key-map-members" class="table-wrapper">
+					<table>
+						<caption id="key-map-members">KeyMap Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>QuantityModifier</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="localization"><code>Localization</code></h2>
+				<p class="decl">public static class Localization &middot; Assets.Scripts &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="localization-members" class="table-wrapper">
+					<table>
+						<caption id="localization-members">Localization Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static Dictionary&lt;int, LocalizationThingDat&gt; ThingLocalized</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Dictionary&lt;int, LocalizationThingDat&gt; FallbackThingsLocalized</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Dictionary&lt;int, string&gt; SlotsName</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Dictionary&lt;int, string&gt; FallbackSlotsName</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="localization-localization-thing-dat"><code>Localization.LocalizationThingDat</code></h2>
+				<p class="decl">public class LocalizationThingDat &middot; Assets.Scripts &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="localization-localization-thing-dat-members" class="table-wrapper">
+					<table>
+						<caption id="localization-localization-thing-dat-members">Localization.LocalizationThingDat Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public string PrefabName</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public string Description</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="machine-tier"><code>MachineTier</code></h2>
+				<p class="decl">public enum MachineTier &middot; Reagents &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="machine-tier-members" class="table-wrapper">
+					<table>
+						<caption id="machine-tier-members">MachineTier Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>TierOne</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>TierTwo</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="material"><code>Material</code></h2>
+				<p class="decl">public class Material : Object &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="material-members" class="table-wrapper">
+					<table>
+						<caption id="material-members">Material Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Shader shader { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Color color { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int renderQueue { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Texture mainTexture { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector2 mainTextureScale { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector2 mainTextureOffset { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public MaterialGlobalIlluminationFlags globalIlluminationFlags { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool enableInstancing { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public HashSet&lt;string&gt; SupportedStringProperties { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public HashSet&lt;int&gt; SupportedIntProperties { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public HashSet&lt;string&gt; EnabledKeywords { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Dictionary&lt;int, float&gt; FloatProperties { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Dictionary&lt;string, float&gt; NamedFloatProperties { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Dictionary&lt;string, int&gt; NamedIntProperties { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Dictionary&lt;int, Texture&gt; TextureProperties { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Dictionary&lt;int, Color&gt; ColorProperties { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Material()</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Material(Shader shader)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Material(Material source)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool HasProperty(string propertyName)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool HasProperty(int nameId)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void SetFloat(int nameId, float value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void SetFloat(string name, float value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void SetInt(string name, int value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void SetTexture(int nameId, Texture value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void SetColor(int nameId, Color value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void EnableKeyword(string keyword)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void DisableKeyword(string keyword)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="material-global-illumination-flags"><code>MaterialGlobalIlluminationFlags</code></h2>
+				<p class="decl">public enum MaterialGlobalIlluminationFlags &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="material-global-illumination-flags-members" class="table-wrapper">
+					<table>
+						<caption id="material-global-illumination-flags-members">MaterialGlobalIlluminationFlags Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>None = 0</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>RealtimeEmissive = 1</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>EmissiveIsBlack = 4</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="mathf"><code>Mathf</code></h2>
+				<p class="decl">public static class Mathf &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="mathf-members" class="table-wrapper">
+					<table>
+						<caption id="mathf-members">Mathf Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public const float PI = MathF.PI</code></td>
+								<td data-label="Kind">Constant</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Abs(float value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static int Abs(int value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Sin(float f)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Cos(float f)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Sqrt(float f)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Exp(float power)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Pow(float f, float p)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static int Min(int a, int b)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Min(float a, float b)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static int Max(int a, int b)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Max(float a, float b)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static int FloorToInt(float f)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static int CeilToInt(float f)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static int RoundToInt(float f)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static int Clamp(int value, int min, int max)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Clamp(float value, float min, float max)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Clamp01(float value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Lerp(float a, float b, float t)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float InverseLerp(float a, float b, float value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float MoveTowards(float current, float target, float maxDelta)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="matrix4x4"><code>Matrix4x4</code></h2>
+				<p class="decl">public struct Matrix4x4 &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="matrix4x4-members" class="table-wrapper">
+					<table>
+						<caption id="matrix4x4-members">Matrix4x4 Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public float m00</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Matrix4x4 identity</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float determinant</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Matrix4x4 inverse</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Matrix4x4 transpose</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float this[int index]</code></td>
+								<td data-label="Kind">Indexer</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Matrix4x4 operator *(Matrix4x4 a, Matrix4x4 b)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 MultiplyPoint3x4(Vector3 point)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 MultiplyVector(Vector3 vector)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="mesh"><code>Mesh</code></h2>
+				<p class="decl">public class Mesh : Object &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="mesh-members" class="table-wrapper">
+					<table>
+						<caption id="mesh-members">Mesh Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Bounds bounds { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool isReadable { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Rendering.IndexFormat indexFormat { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3[] vertices { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int vertexCount</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3[] normals { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector4[] tangents { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector2[] uv { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector2[] uv2 { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Color[] colors { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int[] triangles</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int subMeshCount { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Dictionary&lt;int, int[]&gt; SubmeshTriangles { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Dictionary&lt;int, MeshTopology&gt; SubmeshTopologies { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void SetTriangles(int[] triangles, int submesh, bool calculateBounds = true)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int[] GetTriangles(int submesh)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int[] GetIndices(int submesh)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public MeshTopology GetTopology(int submesh)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void SetIndices(int[] indices, MeshTopology topology, int submesh)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void RecalculateNormals()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void RecalculateTangents()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void RecalculateBounds()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void Optimize()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="mesh-filter"><code>MeshFilter</code></h2>
+				<p class="decl">public class MeshFilter : Object &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="mesh-filter-members" class="table-wrapper">
+					<table>
+						<caption id="mesh-filter-members">MeshFilter Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public GameObject gameObject { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Transform transform { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Mesh sharedMesh { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="mesh-renderer"><code>MeshRenderer</code></h2>
+				<p class="decl">public class MeshRenderer : Renderer &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="mesh-renderer-members" class="table-wrapper">
+					<table>
+						<caption id="mesh-renderer-members">MeshRenderer Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public bool CastShadows { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="mesh-topology"><code>MeshTopology</code></h2>
+				<p class="decl">public enum MeshTopology &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="mesh-topology-members" class="table-wrapper">
+					<table>
+						<caption id="mesh-topology-members">MeshTopology Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>Triangles = 0</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="mono-behaviour"><code>MonoBehaviour</code></h2>
+				<p class="decl">public class MonoBehaviour : Object &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="mono-behaviour-members" class="table-wrapper">
+					<table>
+						<caption id="mono-behaviour-members">MonoBehaviour Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Transform transform { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="network-client"><code>NetworkClient</code></h2>
+				<p class="decl">public static class NetworkClient &middot; Assets.Scripts.Networking &middot; src/StationeersNetworkingStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="network-client-members" class="table-wrapper">
+					<table>
+						<caption id="network-client-members">NetworkClient Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static void Interact(Assets.Scripts.Objects.Interactable interactable, int state)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="network-manager"><code>NetworkManager</code></h2>
+				<p class="decl">public static class NetworkManager &middot; Assets.Scripts.Networking &middot; src/StationeersNetworkingStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="network-manager-members" class="table-wrapper">
+					<table>
+						<caption id="network-manager-members">NetworkManager Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static bool IsClient { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static bool IsServer { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="object"><code>Object</code></h2>
+				<p class="decl">public class Object &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="object-members" class="table-wrapper">
+					<table>
+						<caption id="object-members">Object Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public string name { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public HideFlags hideFlags { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool IsDestroyed { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool Destroyed</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void Destroy(Object obj)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void DestroyImmediate(Object obj)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static T Instantiate&lt;T&gt;(T original) where T : Object</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static T Instantiate&lt;T&gt;(T original, Transform parent, bool worldPositionStays) where T : Object</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static bool operator ==(Object left, Object right)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static bool operator !=(Object left, Object right)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override bool Equals(object obj)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override int GetHashCode()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int GetInstanceID()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="on-server"><code>OnServer</code></h2>
+				<p class="decl">public static class OnServer &middot;  &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="on-server-members" class="table-wrapper">
+					<table>
+						<caption id="on-server-members">OnServer Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static void Interact(Assets.Scripts.Objects.Interactable interactable, int state)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="passive-tooltip"><code>PassiveTooltip</code></h2>
+				<p class="decl">public struct PassiveTooltip &middot;  &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="passive-tooltip-members" class="table-wrapper">
+					<table>
+						<caption id="passive-tooltip-members">PassiveTooltip Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public string Extended { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="physics"><code>Physics</code></h2>
+				<p class="decl">public static class Physics &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="physics-members" class="table-wrapper">
+					<table>
+						<caption id="physics-members">Physics Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static Func&lt;Vector3, Vector3, float, bool&gt; RaycastOverride</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static bool Raycast(Vector3 origin, Vector3 direction, float maxDistance)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="picture-frame-save-data"><code>PictureFrameSaveData</code></h2>
+				<p class="decl">public class PictureFrameSaveData &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+			</section>
+			<section>
+				<h2 id="prefab"><code>Prefab</code></h2>
+				<p class="decl">public static class Prefab &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="prefab-members" class="table-wrapper">
+					<table>
+						<caption id="prefab-members">Prefab Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static event Action OnPrefabsLoaded</code></td>
+								<td data-label="Kind">Event</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Dictionary&lt;string, Thing&gt; Registered { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void Clear()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void RaisePrefabsLoaded()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static T Find&lt;T&gt;(string prefabName) where T : Thing</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="quaternion"><code>Quaternion</code></h2>
+				<p class="decl">public struct Quaternion &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="quaternion-members" class="table-wrapper">
+					<table>
+						<caption id="quaternion-members">Quaternion Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public float x</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float y</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float z</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float w</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Quaternion identity</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Quaternion(float x, float y, float z, float w)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Quaternion Euler(Vector3 euler)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Quaternion operator *(Quaternion a, Quaternion b)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="recipe"><code>Recipe</code></h2>
+				<p class="decl">public class Recipe &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="recipe-members" class="table-wrapper">
+					<table>
+						<caption id="recipe-members">Recipe Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public string Label { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="rect"><code>Rect</code></h2>
+				<p class="decl">public struct Rect &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="rect-members" class="table-wrapper">
+					<table>
+						<caption id="rect-members">Rect Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public float x</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float y</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float width</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float height</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Rect(float x, float y, float width, float height)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="rect-int"><code>RectInt</code></h2>
+				<p class="decl">public struct RectInt : IEquatable&lt;RectInt&gt; &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="rect-int-members" class="table-wrapper">
+					<table>
+						<caption id="rect-int-members">RectInt Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public int x</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int y</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int width</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int height</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public RectInt(int x, int y, int width, int height)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int xMin</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int xMax</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int yMin</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int yMax</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool Equals(RectInt other)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override bool Equals(object obj)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override int GetHashCode()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override string ToString()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="render-texture"><code>RenderTexture</code></h2>
+				<p class="decl">public class RenderTexture : Texture &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="render-texture-members" class="table-wrapper">
+					<table>
+						<caption id="render-texture-members">RenderTexture Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static RenderTexture active { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static RenderTexture GetTemporary( int width, int height, int depthBuffer, RenderTextureFormat format, RenderTextureReadWrite readWrite )</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void ReleaseTemporary(RenderTexture temp)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="render-texture-format"><code>RenderTextureFormat</code></h2>
+				<p class="decl">public enum RenderTextureFormat &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="render-texture-format-members" class="table-wrapper">
+					<table>
+						<caption id="render-texture-format-members">RenderTextureFormat Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>ARGB32</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="render-texture-read-write"><code>RenderTextureReadWrite</code></h2>
+				<p class="decl">public enum RenderTextureReadWrite &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="render-texture-read-write-members" class="table-wrapper">
+					<table>
+						<caption id="render-texture-read-write-members">RenderTextureReadWrite Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>Default</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>Linear</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>sRGB</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="renderer"><code>Renderer</code></h2>
+				<p class="decl">public class Renderer : Object &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="renderer-members" class="table-wrapper">
+					<table>
+						<caption id="renderer-members">Renderer Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Material[] sharedMaterials { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="rocket-binary-reader"><code>RocketBinaryReader</code></h2>
+				<p class="decl">public sealed class RocketBinaryReader : IDisposable &middot; Assets.Scripts.Networking &middot; src/StationeersNetworkingStubs.cs</p>
+				<p>Standalone <code>RocketBinaryReader</code> test stub supporting both a <code>byte</code> array and an externally supplied <code>Stream</code>.</p>
+				<div tabindex="0" role="region" aria-labelledby="rocket-binary-reader-members" class="table-wrapper">
+					<table>
+						<caption id="rocket-binary-reader-members">RocketBinaryReader Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public RocketBinaryReader(byte[] data)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public RocketBinaryReader(Stream stream)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool ReadBoolean()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public byte ReadByte()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int ReadInt32()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public long ReadInt64()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float ReadSingle()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public string ReadString()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void Dispose()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="rocket-binary-writer"><code>RocketBinaryWriter</code></h2>
+				<p class="decl">public sealed class RocketBinaryWriter : IDisposable &middot; Assets.Scripts.Networking &middot; src/StationeersNetworkingStubs.cs</p>
+				<p>Standalone <code>RocketBinaryWriter</code> test stub supporting both an internal <code>MemoryStream</code> (<code>ToArray</code>) and an externally supplied <code>Stream</code>.</p>
+				<div tabindex="0" role="region" aria-labelledby="rocket-binary-writer-members" class="table-wrapper">
+					<table>
+						<caption id="rocket-binary-writer-members">RocketBinaryWriter Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public RocketBinaryWriter()</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public RocketBinaryWriter(Stream stream)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void WriteBoolean(bool value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void WriteByte(byte value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void WriteInt32(int value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void WriteInt64(long value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void WriteSingle(float value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void WriteString(string value)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public byte[] ToArray()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void Dispose()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="shader"><code>Shader</code></h2>
+				<p class="decl">public class Shader : Object &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="shader-members" class="table-wrapper">
+					<table>
+						<caption id="shader-members">Shader Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static Dictionary&lt;string, Shader&gt; RegisteredShaders { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static int PropertyToID(string name)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Shader Find(string name)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="simple-fabricator-base"><code>SimpleFabricatorBase</code></h2>
+				<p class="decl">public class SimpleFabricatorBase : Assets.Scripts.Objects.Thing &middot; Assets.Scripts.Objects.Electrical &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="simple-fabricator-base-members" class="table-wrapper">
+					<table>
+						<caption id="simple-fabricator-base-members">SimpleFabricatorBase Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public bool Powered { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool OnOff { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool isActiveAndEnabled { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool NeedsValidate { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int RefreshCount { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool ThrowOnStartCoroutine { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public System.Collections.IEnumerator LastCoroutine { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void RefreshDynamicThings()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void StartCoroutine(System.Collections.IEnumerator routine)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="slot"><code>Slot</code></h2>
+				<p class="decl">public sealed class Slot &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="slot-members" class="table-wrapper">
+					<table>
+						<caption id="slot-members">Slot Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Slot(DynamicThing occupant = null)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public DynamicThing Get()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="spray-can"><code>SprayCan</code></h2>
+				<p class="decl">public class SprayCan : Thing &middot; Assets.Scripts.Objects.Items &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="spray-can-members" class="table-wrapper">
+					<table>
+						<caption id="spray-can-members">SprayCan Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public UnityEngine.Material PaintMaterial { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="sprite"><code>Sprite</code></h2>
+				<p class="decl">public class Sprite : Object &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="sprite-members" class="table-wrapper">
+					<table>
+						<caption id="sprite-members">Sprite Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Texture2D texture { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Rect rect { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector2 pivot { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float pixelsPerUnit { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Sprite Create(Texture2D texture, Rect rect, Vector2 pivot, float pixelsPerUnit = 100f)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="stationpedia"><code>Stationpedia</code></h2>
+				<p class="decl">public static class Stationpedia &middot; Assets.Scripts.UI &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="stationpedia-members" class="table-wrapper">
+					<table>
+						<caption id="stationpedia-members">Stationpedia Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static void Initialize()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="structure"><code>Structure</code></h2>
+				<p class="decl">public class Structure : Thing &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+			</section>
+			<section>
+				<h2 id="structure-save-data"><code>StructureSaveData</code></h2>
+				<p class="decl">public class StructureSaveData &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+			</section>
+			<section>
+				<h2 id="text-alignment-options"><code>TextAlignmentOptions</code></h2>
+				<p class="decl">public enum TextAlignmentOptions &middot; TMPro &middot; src/UnityUiStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="text-alignment-options-members" class="table-wrapper">
+					<table>
+						<caption id="text-alignment-options-members">TextAlignmentOptions Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>Top = 258</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>MidlineLeft = 513</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>Center = 514</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>Midline = 514</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>MidlineRight = 516</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>Bottom = 1026</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>Baseline = 2050</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>Capline = 4098</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="texture"><code>Texture</code></h2>
+				<p class="decl">public class Texture : Object &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="texture-members" class="table-wrapper">
+					<table>
+						<caption id="texture-members">Texture Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public int width { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int height { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public FilterMode filterMode { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public TextureWrapMode wrapMode { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int anisoLevel { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="texture2d"><code>Texture2D</code></h2>
+				<p class="decl">public class Texture2D : Texture &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="texture2d-members" class="table-wrapper">
+					<table>
+						<caption id="texture2d-members">Texture2D Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public bool isReadable { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public int mipmapCount { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool Applied { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool AppliedMipmaps { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool Compressed { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public byte[] RawTextureData { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Texture2D(int width, int height, TextureFormat format = TextureFormat.RGBA32, bool mipChain = false, bool linear = false)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void LoadRawTextureData(byte[] data)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void Compress(bool highQuality)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Color32[] GetPixels32(int miplevel = 0)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void SetPixels32(Color32[] colors, int miplevel = 0)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void ReadPixels(Rect source, int destX, int destY)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void Apply(bool updateMipmaps = true, bool makeNoLongerReadable = false)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Color32[] InspectPixelsForTest()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="texture-format"><code>TextureFormat</code></h2>
+				<p class="decl">public enum TextureFormat &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="texture-format-members" class="table-wrapper">
+					<table>
+						<caption id="texture-format-members">TextureFormat Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>RGBA32 = 4</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>DXT1 = 10</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>DXT5 = 12</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="texture-wrap-mode"><code>TextureWrapMode</code></h2>
+				<p class="decl">public enum TextureWrapMode &middot; UnityEngine &middot; src/UnityGraphicsStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="texture-wrap-mode-members" class="table-wrapper">
+					<table>
+						<caption id="texture-wrap-mode-members">TextureWrapMode Values</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>Repeat</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>Clamp</code></td>
+								<td data-label="Kind">Value</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="thing"><code>Thing</code></h2>
+				<p class="decl">public class Thing : UnityEngine.MonoBehaviour &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="thing-members" class="table-wrapper">
+					<table>
+						<caption id="thing-members">Thing Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public long ReferenceId { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public string PrefabName { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool BeingDestroyed { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool IsOccluded { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public UnityEngine.GameObject gameObject { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;Slot&gt; Slots { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;object&gt; Renderers { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;object&gt; RocketRenderers { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public CustomColorState CustomColor { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public UnityEngine.Material PaintableMaterial { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;UnityEngine.MeshRenderer&gt; MeshRenderers { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public UnityEngine.MeshFilter MeshFilter { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void Register(long referenceId, Thing thing)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void Unregister(long referenceId)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static T Find&lt;T&gt;(long referenceId) where T : Thing</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public T GetComponentInChildren&lt;T&gt;(bool includeInactive = false) where T : class</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public T[] GetComponentsInChildren&lt;T&gt;(bool includeInactive = false) where T : class</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="thing-delayed-action-instance"><code>Thing.DelayedActionInstance</code></h2>
+				<p class="decl">public sealed class DelayedActionInstance &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="thing-delayed-action-instance-members" class="table-wrapper">
+					<table>
+						<caption id="thing-delayed-action-instance-members">Thing.DelayedActionInstance Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public float Duration { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public string ActionMessage { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool IsDisabled { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool Failed { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;string&gt; StateMessages { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void AppendStateMessage(string message)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public DelayedActionInstance Fail()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public DelayedActionInstance Fail(string message)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public DelayedActionInstance Succeed()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="thing-save-data"><code>ThingSaveData</code></h2>
+				<p class="decl">public sealed class ThingSaveData &middot; Assets.Scripts.Objects &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="thing-save-data-members" class="table-wrapper">
+					<table>
+						<caption id="thing-save-data-members">ThingSaveData Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public List&lt;InteractableState&gt; States { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="transform"><code>Transform</code></h2>
+				<p class="decl">public class Transform : Object &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="transform-members" class="table-wrapper">
+					<table>
+						<caption id="transform-members">Transform Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public Transform parent { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 position { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 forward { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 localPosition { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Quaternion localRotation { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 localScale { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Matrix4x4 worldToLocalMatrix { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Matrix4x4 localToWorldMatrix { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public void SetParent(Transform p, bool worldPositionStays)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool IsChildOf(Transform other)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 TransformPoint(Vector3 pos)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 TransformDirection(Vector3 dir)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public T GetComponent&lt;T&gt;() where T : class</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="vector2"><code>Vector2</code></h2>
+				<p class="decl">public struct Vector2 : IEquatable&lt;Vector2&gt; &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="vector2-members" class="table-wrapper">
+					<table>
+						<caption id="vector2-members">Vector2 Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public float x</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float y</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector2 zero</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector2 one</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector2(float x, float y)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float sqrMagnitude</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Dot(Vector2 lhs, Vector2 rhs)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Distance(Vector2 a, Vector2 b)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector2 operator +(Vector2 a, Vector2 b)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector2 operator -(Vector2 a, Vector2 b)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector2 operator *(Vector2 a, float d)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector2 operator *(float d, Vector2 a)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public bool Equals(Vector2 other)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override bool Equals(object obj)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override int GetHashCode()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public override string ToString()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="vector3"><code>Vector3</code></h2>
+				<p class="decl">public struct Vector3 &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="vector3-members" class="table-wrapper">
+					<table>
+						<caption id="vector3-members">Vector3 Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public float x</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float y</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float z</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 zero</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 one</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 up</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 right</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 forward</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 back</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float sqrMagnitude</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float magnitude</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3 normalized</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector3(float x, float y, float z)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 operator +(Vector3 a, Vector3 b)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 operator -(Vector3 a, Vector3 b)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 operator -(Vector3 a)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 operator *(Vector3 a, float s)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static Vector3 operator /(Vector3 a, float d)</code></td>
+								<td data-label="Kind">Operator</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static float Dot(Vector3 a, Vector3 b)</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="vector4"><code>Vector4</code></h2>
+				<p class="decl">public struct Vector4 &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="vector4-members" class="table-wrapper">
+					<table>
+						<caption id="vector4-members">Vector4 Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public float x</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float y</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float z</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public float w</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Vector4(float x, float y, float z, float w)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="wait-for-seconds-realtime"><code>WaitForSecondsRealtime</code></h2>
+				<p class="decl">public sealed class WaitForSecondsRealtime &middot; UnityEngine &middot; src/UnityCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="wait-for-seconds-realtime-members" class="table-wrapper">
+					<table>
+						<caption id="wait-for-seconds-realtime-members">WaitForSecondsRealtime Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public float WaitTime { get; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public WaitForSecondsRealtime(float time)</code></td>
+								<td data-label="Kind">Constructor</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="world-directory-stub"><code>WorldDirectoryStub</code></h2>
+				<p class="decl">public sealed class WorldDirectoryStub &middot; Assets.Scripts.Serialization &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="world-directory-stub-members" class="table-wrapper">
+					<table>
+						<caption id="world-directory-stub-members">WorldDirectoryStub Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public string DirectoryName { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="world-manager"><code>WorldManager</code></h2>
+				<p class="decl">public static class WorldManager &middot; Assets.Scripts &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="world-manager-members" class="table-wrapper">
+					<table>
+						<caption id="world-manager-members">WorldManager Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static void ClearWorld()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void BeforeLoadDataFiles()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void AfterLoadDataFiles()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="world-manager-recipe-data"><code>WorldManager.RecipeData</code></h2>
+				<p class="decl">public struct RecipeData &middot; Assets.Scripts &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="world-manager-recipe-data-members" class="table-wrapper">
+					<table>
+						<caption id="world-manager-recipe-data-members">WorldManager.RecipeData Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public string PrefabName</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Reagents.MachineTier RecipeTier</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public Recipe Recipe</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="world-save-stub"><code>WorldSaveStub</code></h2>
+				<p class="decl">public sealed class WorldSaveStub &middot; Assets.Scripts.Serialization &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="world-save-stub-members" class="table-wrapper">
+					<table>
+						<caption id="world-save-stub-members">WorldSaveStub Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public WorldDirectoryStub World { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<h2 id="xml-save-load"><code>XmlSaveLoad</code></h2>
+				<p class="decl">public sealed class XmlSaveLoad &middot; Assets.Scripts.Serialization &middot; src/StationeersCoreStubs.cs</p>
+				<div tabindex="0" role="region" aria-labelledby="xml-save-load-members" class="table-wrapper">
+					<table>
+						<caption id="xml-save-load-members">XmlSaveLoad Members</caption>
+						<thead><tr><th scope="col">Signature</th><th scope="col">Kind</th><th scope="col">Summary</th></tr></thead>
+						<tbody>
+							<tr>
+								<td data-label="Signature"><code>public static XmlSaveLoad Instance { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public WorldSaveStub CurrentWorldSave { get; set; }</code></td>
+								<td data-label="Kind">Property</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void LoadWorld()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+							<tr>
+								<td data-label="Signature"><code>public static void GetWorldData()</code></td>
+								<td data-label="Kind">Method</td>
+								<td data-label="Summary">-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+		</div>
+	</main>
+	<footer class="site-footer">
+		<div class="footer-inner">
+			<p>Stationeers TestKit &middot; MIT Licence &middot; Generated from source XML comments.</p>
+		</div>
+	</footer>
+	<script src="./search-index.js"></script>
+	<script src="./search.js"></script>
+</body>
+</html>
